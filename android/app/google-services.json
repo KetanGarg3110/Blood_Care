@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "775710624638",
+    "project_id": "bloodcare-75ffb",
+    "storage_bucket": "bloodcare-75ffb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:775710624638:android:e46eb5237bb4ebd3fc012f",
+        "android_client_info": {
+          "package_name": "com.example.blood_care"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKlulA0TDy0hP8IYMjP7y2O7sMwhVSr-w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
